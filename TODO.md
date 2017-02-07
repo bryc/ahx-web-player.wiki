@@ -7,3 +7,5 @@ One alternative is to build on the idea of a **filepath array**: Instead of gene
 Another alternative is sadly not automatic and requires a one-time setup by the user, but has much better maintainability potential. The user is instructed to load a compressed archive which is then put into WebSQL, IndexedDB or localStorage. This is rather complex and requires a JavaScript library that can read archives, and iterate over the files inside and insert them into the database. However once done, the app will have no problem reading the files directly from the database, and should theoretically be faster than my other solution. This option would typically be disabled if run over HTTP to make use of the XHR API, however we can still allow the user to load the ZIP file in addition to extracting it.
 
 In fact, because the user has to extract the ZIP anyway, it is perhaps even preferable that the user simply load the ZIP into the app itself! 
+
+https://gildas-lormeau.github.io/zip.js/ This library actually works quite well. Try to use with IndexedDB.
